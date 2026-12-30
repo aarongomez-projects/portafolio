@@ -502,3 +502,12 @@ body {
   gap: 0.75rem;
   align-items: start;
 }
+
+.equipment-title {
+  margin-top: 3rem;
+  scroll-margin-top: 5rem;
+}
+
+.equipment-grid {
+  margin-top: 1.5rem;
+}
