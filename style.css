@@ -480,3 +480,25 @@ body {
   }
 }
 
+.project-card .shot {
+  display: block;
+  margin-top: 0.75rem;
+}
+
+.project-card .shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.project-wide {
+  grid-column: 1 / -1;
+}
+
+.project-card .shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 0.75rem;
+  align-items: start;
+}
